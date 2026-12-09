@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: springdashh-service
+spec:
+  type: NodePort
+  selector:
+    app: springdashh-service
+  ports:
+    - name: http
+      port: 80
+      targetPort: 8080
